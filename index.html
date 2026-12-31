@@ -13,4 +13,1006 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://blog.psalaw.adv.br/index.html">
 <link rel="alternate" type="application/rss+xml" title="Blog PSA Advocacia Empresarial" href="feed.xml">
-PLACEHOLDER_WILL_BE_REPLACED
+<style>
+
+  :root{
+    --bg:#FAF8F4;
+    --card:#FFFFFF;
+    --ink:#241F18;
+    --text:#4A4238;
+    --muted:#8C8172;
+    --gold:#AC8E53;
+    --gold-dark:#8A6F3D;
+    --border:#E8E1D3;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:var(--bg);
+    min-height:100vh;
+    font-family:'Inter',sans-serif;
+    color:var(--ink);
+  }
+  a{ color:var(--gold-dark); text-decoration:none; }
+  header.site{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:22px 24px;
+    max-width:760px;
+    margin:0 auto;
+    border-bottom:1px solid var(--border);
+  }
+  header.site .brand{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    text-decoration:none;
+  }
+  header.site .brand img{ width:34px; height:34px; }
+  header.site .brand span{
+    font-family:'Playfair Display',serif;
+    font-weight:700;
+    font-size:15px;
+    letter-spacing:0.1em;
+    color:var(--ink);
+  }
+  header.site nav a{
+    font-family:'Inter',sans-serif;
+    font-size:13px;
+    color:var(--muted);
+    margin-left:20px;
+    text-decoration:none;
+  }
+  main{
+    max-width:680px;
+    margin:0 auto;
+    padding:36px 24px 60px;
+  }
+  main.wide{ max-width:760px; }
+  footer.site{
+    max-width:760px;
+    margin:0 auto;
+    padding:24px;
+    border-top:1px solid var(--border);
+    font-family:'Inter',sans-serif;
+    font-size:11.5px;
+    color:var(--muted);
+    text-align:center;
+  }
+  .contact-row{
+    display:flex;
+    justify-content:center;
+    gap:18px;
+    flex-wrap:wrap;
+    margin-top:14px;
+    padding-top:14px;
+    border-top:1px solid var(--border);
+  }
+  .contact-row a{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    font-family:'Inter',sans-serif;
+    font-size:12px;
+    color:var(--muted);
+    text-decoration:none;
+  }
+  .contact-row a svg{
+    flex-shrink:0;
+    opacity:0.85;
+  }
+  .contact-row a:hover{ color:var(--gold-dark); }
+
+  .tag{
+    display:inline-block;
+    font-family:'Inter',sans-serif;
+    font-size:10.5px;
+    font-weight:600;
+    letter-spacing:0.03em;
+    color:var(--gold-dark);
+    background:rgba(172,142,83,0.10);
+    border:1px solid rgba(172,142,83,0.3);
+    border-radius:999px;
+    padding:3px 10px;
+    margin-right:6px;
+    margin-bottom:6px;
+  }
+
+  .post-card{
+    display:block;
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:22px 24px;
+    margin-bottom:18px;
+    box-shadow:0 2px 8px rgba(36,31,24,0.04);
+    transition:border-color 0.15s, box-shadow 0.15s;
+  }
+  .post-card:hover{ border-color:var(--gold); box-shadow:0 4px 14px rgba(36,31,24,0.08); }
+  .post-card .data{
+    font-family:'Inter',sans-serif;
+    font-size:11px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin-bottom:8px;
+  }
+  .post-card h2{
+    font-family:'Playfair Display',serif;
+    font-size:21px;
+    line-height:1.25;
+    color:var(--ink);
+    margin-bottom:8px;
+  }
+  .post-card p{
+    font-family:'Inter',sans-serif;
+    font-size:14px;
+    line-height:1.55;
+    color:var(--text);
+  }
+  h1.page-title{
+    font-family:'Playfair Display',serif;
+    font-size:30px;
+    color:var(--ink);
+    margin-bottom:8px;
+  }
+  p.page-sub{
+    font-family:'Inter',sans-serif;
+    font-size:14.5px;
+    color:var(--muted);
+    margin-bottom:32px;
+  }
+
+  .filter-row{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+    margin-bottom:28px;
+  }
+  .filter-tag{
+    font-family:'Inter',sans-serif;
+    font-size:11.5px;
+    font-weight:600;
+    color:var(--gold-dark);
+    background:rgba(172,142,83,0.08);
+    border:1px solid rgba(172,142,83,0.25);
+    border-radius:999px;
+    padding:5px 13px;
+  }
+
+  img{ max-width:100%; height:auto; }
+  html{ -webkit-text-size-adjust:100%; overflow-x:hidden; }
+  body{ overflow-x:hidden; }
+
+  @media (max-width: 640px){
+    header.site{ padding:16px 18px; }
+    header.site .brand span{ font-size:13px; }
+    header.site nav a{ font-size:12px; margin-left:12px; }
+    main{ padding:24px 18px 50px; }
+    h1.page-title{ font-size:24px; }
+    .post-card{ padding:18px 18px; }
+    .post-card h2{ font-size:18px; }
+  }
+  @media (min-width: 641px) and (max-width: 1024px){
+    main{ padding:32px 28px 56px; }
+  }
+
+  .wa-float{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    width:56px;
+    height:56px;
+    background:#25D366;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 4px 14px rgba(36,31,24,0.25);
+    z-index:999;
+    text-decoration:none;
+  }
+  .wa-float svg{ width:28px; height:28px; }
+  .wa-float:hover{ opacity:0.92; }
+  @media (max-width: 640px){
+    .wa-float{ width:50px; height:50px; bottom:16px; right:16px; }
+    .wa-float svg{ width:24px; height:24px; }
+  }
+</style>
+</head>
+<body>
+<header class="site">
+  <a href="index.html" class="brand">
+    <img src="psa-logo.png" alt="PSA Advocacia Empresarial">
+    <span>PSA BLOG</span>
+  </a>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="https://newsletter.psalaw.adv.br">Newsletter</a>
+  </nav>
+</header>
+
+<main class="wide">
+  <h1 class="page-title">Blog PSA Advocacia Empresarial</h1>
+  <p class="page-sub">Compliance, imobiliário, cartório, empresarial e tributário — sem juridiquês.</p>
+  <div class="filter-row"><span class="filter-tag">Todos</span><span class="filter-tag">Compliance</span><span class="filter-tag">Imobiliário</span><span class="filter-tag">Cartório</span><span class="filter-tag">Empresarial</span><span class="filter-tag">Tributário</span></div>
+
+                <a href="ato-conjunto-30-saldo-credor-fevereiro.html" class="post-card">
+    <div class="data">31 de dezembro de 2026</div>
+    <h2>Ato Conjunto RFB/CGIBS nº 30/2026: prorrogação formal de IBS e CBS e <em>perda do saldo credor</em> apurado até fevereiro</h2>
+    <p>Ato Conjunto RFB/CGIBS nº 30, de 30/12/2026, formaliza administrativamente o adiamento da cobrança de IBS e CBS para 1º de março de 2027 e dispõe que o saldo credor apurado por estimativa até 28/02/2027, inclusive crédito presumido, será desconsiderado e não ressarcido.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+                <a href="ato-conjunto-rfb-cgibs-29-aliquotas-cbs-ibs-2027.html" class="post-card">
+    <div class="data">30 de dezembro de 2026</div>
+    <h2>Ato Conjunto RFB/CGIBS nº 29/2026: alíquotas definitivas da CBS e do IBS para <em>2027</em></h2>
+    <p>Aprovados na 26ª Reunião Extraordinária do Conselho Superior do CGIBS, os Atos Conjuntos nº 29 e nº 28 fixam as alíquotas de CBS e IBS para o ano-calendário de 2027 — regra geral e seis regimes especiais — e estendem o Programa de Conformidade até 28/02/2027.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+                <a href="comunicado-conjunto-destaque-cbs-ibs-janeiro-2027.html" class="post-card">
+    <div class="data">29 de dezembro de 2026</div>
+    <h2>Destaque de CBS e IBS em documentos fiscais a partir de <em>1º de janeiro de 2027</em></h2>
+    <p>Comunicado Conjunto RFB/CGIBS de 24/12/2026 mantém o cronograma de destaque da CBS e do IBS para janeiro, a despeito do adiamento da cobrança plena para março. Manifesto de cinco entidades de tecnologia, de 29/12/2026, aponta 37 de 38 pendências técnicas ainda sem solução.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+                <a href="pejotizacao-mecanico-aeronaves-vinculo-trt2.html" class="post-card">
+    <div class="data">28 de dezembro de 2026</div>
+    <h2>Pejotização: 19ª Vara do Trabalho de SP reconhece vínculo de emprego em contratação formalizada como <em>pessoa jurídica</em></h2>
+    <p>Sentença no processo nº 1000361-53.2026.5.02.0019 reconhece vínculo empregatício de mecânico contratado via PJ, com fundamento na subordinação fática (arts. 2º e 3º da CLT), condenando a empresa a periculosidade e verbas rescisórias.</p>
+    <div style="margin-top:12px;"><span class="tag">Trabalhista</span><span class="tag">Empresarial</span></div>
+  </a>
+
+                <a href="trt5-liminar-manipulacao-escala-natal-ec141.html" class="post-card">
+    <div class="data">25 de dezembro de 2026</div>
+    <h2>TRT-5 veda manipulação de escala para frustrar o descanso semanal da <em>EC nº 141/2026</em> no Natal</h2>
+    <p>Em sede de plantão judiciário, o TRT da 5ª Região deferiu liminar parcial vedando a duas empresas de transporte coletivo de Salvador a manipulação de escalas para frustrar, no feriado de Natal, o direito a 2 dias de descanso semanal remunerado garantido pela EC nº 141/2026.</p>
+    <div style="margin-top:12px;"><span class="tag">Trabalhista</span><span class="tag">Empresarial</span></div>
+  </a>
+
+                <a href="stf-dino-destaque-plenario-fisico-adiamento-reforma.html" class="post-card">
+    <div class="data">24 de dezembro de 2026</div>
+    <h2>Destaque de Flávio Dino leva julgamento do acordo de adiamento ao plenário físico do STF</h2>
+    <p>Antes de concluído o referendo virtual da homologação do acordo que adiou a CBS, o IBS e o Imposto Seletivo para março de 2027, o ministro Flávio Dino pediu destaque, zerando o placar e remetendo o julgamento ao plenário físico, sem data definida.</p>
+    <span class="tag">Tributário</span><span class="tag">Empresarial</span>
+  </a>
+
+                <a href="tjgo-prazo-30-dias-cdc-nao-renova.html" class="post-card">
+    <div class="data">23 de dezembro de 2026</div>
+    <h2>TJGO: prazo de 30 dias do art. 18, §1º, do CDC <em>não se renova</em> a cada retorno à assistência técnica</h2>
+    <p>Sentença da 19ª Vara Cível e Ambiental de Goiânia (processo nº 5652075-57.2024.8.09.0051) rescinde contrato de compra e venda por descumprimento do prazo legal de sanação do vício, afastando a renovação automática do prazo a cada retorno à oficina.</p>
+    <div style="margin-top:12px;"><span class="tag">Consumidor</span><span class="tag">Compliance</span></div>
+  </a>
+
+                <a href="stf-toffoli-homologa-acordo-adiamento-marco-2027.html" class="post-card">
+    <div class="data">22 de dezembro de 2026</div>
+    <h2>STF homologa acordo e adia início pleno da reforma tributária para <em>1º de março de 2027</em></h2>
+    <p>Decisão monocrática do ministro Dias Toffoli, de 21 de dezembro de 2026, nas ADIs 8.053 e 8.071, homologa acordo entre a União, o Comitê Gestor do IBS e confederações do setor produtivo, adiando o início da cobrança plena da CBS, do IBS e do Imposto Seletivo de janeiro para março de 2027.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+                <a href="provimento-259-cnj-fiscalizacao-tributaria-cartorios.html" class="post-card">
+    <div class="data">18 de dezembro de 2026</div>
+    <h2>Provimento CN-CNJ nº 259/2026: nova disciplina de escrituração e <em>fiscalização tributária</em> das serventias extrajudiciais</h2>
+    <p>O Provimento CN-CNJ nº 259/2026 altera o Código Nacional de Normas da Corregedoria Nacional de Justiça, disciplinando a escrituração do Livro Diário Auxiliar da Receita e da Despesa e a fiscalização tributária de cartórios. Análise dos fundamentos normativos, âmbito de aplicação e prazo de adequação.</p>
+    <div style="margin-top:12px;"><span class="tag">Cartório</span><span class="tag">Compliance</span></div>
+  </a>
+
+                <a href="ato-conjunto-rfb-cgibs-15-regime-transitorio-cbs-ibs.html" class="post-card">
+    <div class="data">17 de dezembro de 2026</div>
+    <h2>Regime transitório de recolhimento da CBS e do IBS: <em>Ato Conjunto RFB/CGIBS nº 15/2026</em></h2>
+    <p>Análise do Ato Conjunto RFB/CGIBS nº 15, de 14 de dezembro de 2026: institui regime transitório de recolhimento da CBS e do IBS para os períodos de apuração de janeiro a outubro de 2027, com sistemática de saldo estimado mensal e prazos diferenciados para o saldo definitivo.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+<a href="stf-toffoli-nega-adiamento-reforma-tributaria.html" class="post-card">
+    <div class="data">16 de dezembro de 2026</div>
+    <h2>STF mantém cronograma da reforma tributária: liminar <em>indeferida nas ADIs 8.053 e 8.071</em></h2>
+    <p>O ministro Dias Toffoli indeferiu o pedido de medida cautelar de CNA, CNC, CNT e CNS para adiar a cobrança da CBS e do IBS. Decisão provisória vai a referendo do Plenário Virtual.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+<a href="stf-julgamento-final-escala-5x2.html" class="post-card">
+    <div class="data">16 de dezembro de 2026</div>
+    <h2>STF conclui julgamento e mantém cronograma de transição da escala 5x2 a partir de <em>16 de dezembro de 2026</em></h2>
+    <p>O Plenário julgou as ADIs 8.041 e 8.042 e manteve a aplicação imediata da EC 141/2026. Cláusulas coletivas incompatíveis perdem efeito hoje; prazo de 90 dias para renegociação.</p>
+    <div style="margin-top:12px;"><span class="tag">Trabalhista</span><span class="tag">Compliance</span></div>
+  </a>
+
+
+<a href="cooperativas-ibs-cbs-prorrogacao-15-dezembro.html" class="post-card">
+    <div class="data">15 de dezembro de 2026</div>
+    <h2>Prorrogação do prazo de opção pelo Regime Específico do IBS e da CBS para cooperativas: adesão até <em>15 de dezembro de 2026</em></h2>
+    <p>Liminar da 6ª Vara da Fazenda Pública do DF, em mandado de segurança coletivo da OCB, suspendeu o prazo original de 31/10/2026. Nota conjunta RFB/CGIBS de 4/12/2026 fixa o novo termo final em 15/12/2026.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+
+        <a href="in-rfb-2355-puc-creditos-pis-cofins-cbs.html" class="post-card">
+    <div class="data">14 de dezembro de 2026</div>
+    <h2>IN RFB nº 2.355/2026: regulamentação do PUC para compensação de créditos de <em>PIS/Pasep e Cofins com a CBS</em></h2>
+    <p>Instrução Normativa RFB nº 2.355, de 4 de dezembro de 2026, divulgada em 14 de dezembro, autoriza pessoas jurídicas a compensar saldo credor de PIS/Pasep e Cofins remanescente em 31/12/2026 com débitos próprios da CBS. Análise dos requisitos, do procedimento via PER/DCOMP e dos prazos.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+
+        <a href="tst-fibromialgia-dispensa-discriminatoria.html" class="post-card">
+    <div class="data">14 de dezembro de 2026</div>
+    <h2>TST mantém condenação por dispensa discriminatória no retorno de afastamento por <em>fibromialgia</em></h2>
+    <p>A 3ª Turma do TST manteve, por unanimidade, condenação ao pagamento em dobro da remuneração de período de afastamento (RR 694-74.2024.5.10.0017), com fundamento na Lei nº 9.029/1995 e nas Súmulas 28 e 443 do TST.</p>
+    <div style="margin-top:12px;"><span class="tag">Trabalhista</span><span class="tag">Compliance</span></div>
+  </a>
+
+
+                <a href="senado-plenario-aprova-aliquota-cbs-105.html" class="post-card">
+    <div class="data">9 de dezembro de 2026</div>
+    <h2>Plenário do Senado aprova alíquota de referência da CBS em <em>10,5%</em> para 2027</h2>
+    <p>Horas após a aprovação na CAE, o Plenário do Senado Federal aprovou, por votação simbólica, projeto de resolução que fixa a alíquota de referência da CBS em 10,5% para 2027. Texto segue para promulgação.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+        <a href="cae-aprova-aliquota-cbs-105-dezembro.html" class="post-card">
+    <div class="data">9 de dezembro de 2026</div>
+    <h2>CAE aprova alíquota de referência da CBS em <em>10,5%</em> para 2027</h2>
+    <p>A Comissão de Assuntos Econômicos do Senado aprovou, por unanimidade, relatório que fixa a alíquota de referência da CBS em 10,5% para 2027 — abaixo dos 11,3% calculados pelo TCU. Texto segue para o plenário.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+        <a href="tjsp-administrador-prova-dano-nexo-causal.html" class="post-card">
+    <div class="data">9 de dezembro de 2026</div>
+    <h2>Presunção de culpa do administrador não dispensa prova de <em>dano e nexo causal</em></h2>
+    <p>A 1ª Câmara Reservada de Direito Empresarial do TJ-SP reformou condenação de R$ 6,7 milhões por ausência de prova do dano e do nexo causal, aplicando o precedente do STJ fixado no REsp 1.943.829/RJ.</p>
+    <div style="margin-top:12px;"><span class="tag">Empresarial</span><span class="tag">Compliance</span></div>
+  </a>
+
+        <a href="cae-adia-votacao-aliquota-cbs-9-dezembro.html" class="post-card">
+    <div class="data">8 de dezembro de 2026</div>
+    <h2>CAE adia para <em>9 de dezembro de 2026</em> a leitura do relatório da alíquota de referência da CBS</h2>
+    <p>Relator contesta o cálculo do TCU (11,3%) e pede mais tempo para ajustar o texto com a Receita Federal e a Fazenda. Prazo legal para o Senado deliberar vai até 15 de dezembro.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+        <a href="transicao-escala-6x1-dezembro-2026.html" class="post-card">
+    <div class="data">7 de dezembro de 2026</div>
+    <h2>Transição da escala 6x1: regras da liminar do STF e o calendário mantido para <em>16 de dezembro de 2026</em></h2>
+    <p>Análise da medida cautelar do ministro Flávio Dino nas ADIs 8.041 e 8.042 e dos efeitos do destaque do ministro Luiz Fux sobre a tramitação do caso no STF.</p>
+    <div style="margin-top:12px;"><span class="tag">Trabalhista</span><span class="tag">Empresarial</span></div>
+  </a>
+
+        <a href="cae-vota-aliquota-cbs-8-dezembro.html" class="post-card">
+    <div class="data">5 de dezembro de 2026</div>
+    <h2>CAE aprecia, em <em>8 de dezembro de 2026</em>, a alíquota de referência da CBS para 2027</h2>
+    <p>A Comissão de Assuntos Econômicos do Senado agendou reunião para apreciar o parecer sobre a alíquota de referência da CBS. Análise do fundamento normativo, da divergência técnica apresentada pela CNT e dos prazos legais até o fim do exercício.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+        <a href="stf-toffoli-5-dias-adiamento-cbs.html" class="post-card">
+    <div class="data">3 de dezembro de 2026</div>
+    <h2>STF fixa prazo de <em>cinco dias</em> para manifestação sobre adiamento da cobrança integral da CBS</h2>
+    <p>Em decisão de 2 de dezembro de 2026, o ministro Dias Toffoli, relator da ADI 8053, determinou que Governo Federal e Congresso Nacional se manifestem em cinco dias sobre pedido de adiamento da cobrança integral da CBS, prevista para 1º de janeiro de 2027.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+        <a href="resolucao-cgsn-196-2026-transicao-simples-nacional-ibs-cbs.html" class="post-card">
+    <div class="data">24 de novembro de 2026</div>
+    <h2>Resolução CGSN nº 196/2026: a transição do Simples Nacional para o IBS e a CBS</h2>
+    <p>Comitê Gestor do Simples Nacional disciplina, entre 2027 e 2033, a incidência gradual do IBS e da CBS sobre ME e EPP optantes, com regra de transição de regime de caixa já aplicável a 31 de dezembro de 2026.</p>
+    <span class="tag">Tributário</span><span class="tag">Empresarial</span>
+  </a>
+
+<a href="tst-apelido-racista-padaria.html" class="post-card">
+    <div class="data">23 de novembro de 2026</div>
+    <h2>TST mantém condenação por <em>"racismo recreativo"</em> no trabalho e reforça dever de coibir apelidos discriminatórios</h2>
+    <p>7ª Turma do TST nega provimento a agravo de instrumento por ausência de transcendência e mantém condenação solidária de duas empresas por dano moral decorrente de apelidos raciais reiterados de um gerente a subordinado.</p>
+    <div style="margin-top:12px;"><span class="tag">Compliance</span><span class="tag">Empresarial</span></div>
+  </a>
+
+
+    <a href="cae-requerimento-tcu-metodologia-cbs.html" class="post-card">
+    <div class="data">19 de novembro de 2026</div>
+    <h2>CAE aprova requerimento ao TCU sobre a <em>metodologia da alíquota de referência da CBS</em></h2>
+    <p>Em audiência de 17 de novembro de 2026, o ministro da Fazenda defendeu a alíquota de 11,3% da CBS perante a CAE, projetando carga efetiva de 8,5%. Em 18 de novembro, a comissão aprovou requerimento do relator Eduardo Braga exigindo que o TCU detalhe a metodologia do cálculo.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="tjsp-suspensao-ibs-cbs-base-icms.html" class="post-card">
+    <div class="data">18 de novembro de 2026</div>
+    <h2>TJSP suspende dez decisões que excluíam <em>IBS e CBS da base do ICMS</em></h2>
+    <p>Decisão de 9 de novembro de 2026 do presidente do TJSP suspendeu os efeitos de três sentenças e sete liminares favoráveis a contribuintes, a pedido do Estado de São Paulo, que estima perda de R$ 10,2 bilhões em 2027. Análise do fundamento invocado e dos riscos para contribuintes com decisão favorável em curso.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="tema-929-stj-devolucao-dobro-cobranca-indevida.html" class="post-card">
+    <div class="data">18 de novembro de 2026</div>
+    <h2>Tema 929 do STJ: devolução em dobro de cobrança indevida dispensa prova de <em>má-fé</em> do fornecedor</h2>
+    <p>A Corte Especial do STJ fixou tese vinculante: a devolução em dobro de cobrança indevida ao consumidor independe de má-fé do fornecedor e afasta a modulação temporal antes aplicada, alcançando também cobranças pretéritas.</p>
+    <div style="margin-top:12px;"><span class="tag">Compliance</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="nf-e-notas-tecnicas-prorrogadas-14-dezembro.html" class="post-card">
+    <div class="data">17 de novembro de 2026</div>
+    <h2>Novo adiamento do cronograma de Notas Técnicas da NF-e: produção migra de <em>16/11 para 14/12/2026</em></h2>
+    <p>Aviso do Comitê Gestor do IBS e da Receita Federal, de 12 de novembro de 2026, prorroga a entrada em produção das Notas Técnicas 2026.004, 2026.005, 2026.006 e 2026.008. Duas regras da mesma leva, porém, entraram em vigor em 16 de novembro sem prorrogação.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="pl-5854-retencao-dividendos-15.html" class="post-card">
+    <div class="data">17 de novembro de 2026</div>
+    <h2>PL nº 5.854/2026: proposta de retenção de <em>15% de IRRF</em> sobre lucros e dividendos pagos a pessoas físicas</h2>
+    <p>Protocolado em 13 de novembro de 2026, o PL nº 5.854/2026 propõe suprimir o limite mensal de R$ 50.000,00 da Lei nº 15.270/2025 e reter 15% desde o primeiro real. Análise do regime vigente, das alterações propostas e do estágio de tramitação.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="reducao-30-profissoes-regulamentadas.html" class="post-card">
+    <div class="data">17 de novembro de 2026</div>
+    <h2>Redução de 30% de IBS e CBS: requisitos da sociedade profissional e <em>revisão do contrato social</em> antes de 2027</h2>
+    <p>Análise do art. 127 da LC nº 214/2025: rol taxativo de dezoito profissões, cinco requisitos cumulativos para a sociedade profissional, regime próprio de 60% para serviços de saúde e pontos de atenção na revisão do contrato social antes do início da CBS.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="cgibs-dispensa-cnpj-produtor-rural-transportador-2028.html" class="post-card">
+    <div class="data">16 de novembro de 2026</div>
+    <h2>CGIBS aprova ajustes ao Regulamento do IBS e institui dispensa temporária de CNPJ para <em>produtores rurais e transportadores autônomos</em> (2027–2028)</h2>
+    <p>Em reunião de 10 de novembro de 2026 em Joinville (SC), o CGIBS aprovou ajustes ao Regulamento do IBS, prorrogou a DeRE e anunciou dispensa de inscrição no CNPJ para produtor rural pessoa física e transportador autônomo de carga que não optarem pelo regime regular.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="bem-familia-garantia-divida-empresa.html" class="post-card">
+    <div class="data">16 de novembro de 2026</div>
+    <h2>Impenhorabilidade do bem de família de terceiro garantidor: aplicação do <em>Tema 1.261/STJ</em></h2>
+    <p>Sentença da 1ª Vara Cível de Colombo/PR reconhece a impenhorabilidade de imóvel hipotecado por terceiro não sócio em garantia de dívida de pessoa jurídica, aplicando o Tema Repetitivo 1.261 do STJ.</p>
+    <div style="margin-top:12px;"><span class="tag">Imobiliário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="cae-senado-audiencias-aliquota-cbs.html" class="post-card">
+    <div class="data">13 de novembro de 2026</div>
+    <h2>CAE do Senado inicia audiências públicas sobre a <em>alíquota de referência da CBS</em></h2>
+    <p>Em 10 de novembro de 2026, o TCU entregou ao Senado o acórdão que fixa a alíquota de referência da CBS em 11,3%. A Comissão de Assuntos Econômicos iniciou audiências públicas em 11 de novembro, com contestação técnica do setor produtivo. Prazo final: 15 de dezembro de 2026.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="programa-conformidade-reforma-tributaria-2027.html" class="post-card">
+    <div class="data">12 de novembro de 2026</div>
+    <h2>Programa de Conformidade da Reforma Tributária do Consumo para <em>2027</em>: correção preventiva e prazo de 31 de dezembro</h2>
+    <p>Em 11 de novembro de 2026, a Receita Federal apresentou o Programa de Conformidade da Reforma Tributária do Consumo para 2027: presunção de boa-fé para correção de erros, prazo de 31 de dezembro de 2026 para inconsistências já identificadas, e cronograma normativo até março de 2027.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="cbs-regra-transicao-opcional-split-payment-2027.html" class="post-card">
+    <div class="data">12 de novembro de 2026</div>
+    <h2>Regra de transição opcional da CBS: cálculo por <em>estimativa</em> nos meses iniciais de vigência</h2>
+    <p>A Receita Federal anunciou, em 11 de novembro de 2026, a intenção de propor ao Congresso Nacional uma regra opcional de transição para a CBS, com apuração por estimativa em razão da implementação ainda parcial do Split Payment.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="prescricao-dez-anos-ex-dirigente-associacao.html" class="post-card">
+    <div class="data">11 de novembro de 2026</div>
+    <h2>Prescrição decenal para responsabilizar ex-dirigente de associação: STJ afasta art. 206, §3º, VII, "b" (REsp 2.266.225)</h2>
+    <p>A 3ª Turma do STJ fixou em dez anos, e não três, o prazo prescricional para associação cobrar prejuízos causados por ex-presidente. Análise dos fundamentos e das questões ainda abertas para cooperativas, fundações e sociedades simples.</p>
+    <span class="tag">Jurídico</span><span class="tag">Compliance</span>
+  </a>
+
+    <a href="mp-1399-aliquotas-produto-cbs-emendas.html" class="post-card">
+    <div class="data">10 de novembro de 2026</div>
+    <h2>MP 1.399/2026: alíquotas por produto, vinculação à CBS e <em>encerramento do prazo de emendas</em></h2>
+    <p>A tabela completa de alíquotas do Imposto Seletivo por categoria foi divulgada (cigarros a 66,7%), e o prazo regimental para emendas à MP se encerra em 10 de novembro de 2026.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="tema-1372-stj-icms-difal-pis-cofins.html" class="post-card">
+    <div class="data">9 de novembro de 2026</div>
+    <h2>Tema 1.372/STJ: ICMS-Difal excluído da base de cálculo do <em>PIS e da Cofins</em></h2>
+    <p>A Primeira Seção do STJ fixou, em repetitivo, que o Difal não compõe a base do PIS e da Cofins. A Justiça Federal de São Paulo já aplicou a tese em mandado de segurança de uma distribuidora, com direito a compensação.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="petrobras-periodo-transicao-sem-multa-reforma-tributaria.html" class="post-card">
+    <div class="data">9 de novembro de 2026</div>
+    <h2>Petrobras requer à Fazenda período de transição <em>sem aplicação de multas</em> na reforma tributária</h2>
+    <p>A presidente da Petrobras confirmou, em fórum na Emerj, requerimento formal ao Ministério da Fazenda por período de transição sem penalidades na implementação da reforma tributária sobre o consumo.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="oab-manifesto-adiamento-reforma-tributaria-2028.html" class="post-card">
+    <div class="data">6 de novembro de 2026</div>
+    <h2>Manifesto da OAB propõe adiamento para 2028; Fazenda mantém <em>cronograma de janeiro de 2027</em></h2>
+    <p>Conselho Federal e as 27 seccionais da OAB defendem adiar a CBS e o Imposto Seletivo para 2028. O Ministério da Fazenda mantém, por ora, a vigência em janeiro de 2027, mas fontes do governo admitem discutir atraso de até 6 meses.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="adi-8041-stf-nega-liminar-escala-6x1.html" class="post-card">
+    <div class="data">6 de novembro de 2026</div>
+    <h2>ADI 8.041: STF nega liminar e mantém, por ora, o cronograma da <em>EC nº 141/2026</em></h2>
+    <p>O ministro Flávio Dino indeferiu o pedido de medida cautelar da CNC para dilatar o cronograma de implementação da EC nº 141/2026 e designou audiência de conciliação para 10 de novembro de 2026.</p>
+    <div style="margin-top:12px;"><span class="tag">Trabalhista</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="mp-1399-2026-imposto-seletivo-aliquotas.html" class="post-card">
+    <div class="data">5 de novembro de 2026</div>
+    <h2>Medida Provisória 1.399/2026 fixa as alíquotas do <em>Imposto Seletivo</em> para o período de transição de 2027</h2>
+    <p>A MP 1.399/2026, publicada em edição extra do DOU na noite de 4 de novembro de 2026, fixou as alíquotas do Imposto Seletivo. Vigência a partir de 2 de fevereiro de 2027, por força da noventena constitucional.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="tst-dirigente-cooperativa-estabilidade.html" class="post-card">
+    <div class="data">4 de novembro de 2026</div>
+    <h2>TST afasta estabilidade provisória de dirigente de cooperativa <em>sem correlação com a atividade empresarial</em></h2>
+    <p>Análise do processo nº 1261-71.2019.5.07.0015: a 7ª Turma do TST exige correlação entre o objeto da cooperativa e a atividade da empregadora para reconhecer a estabilidade do art. 55 da Lei nº 5.764/1971.</p>
+    <div style="margin-top:12px;"><span class="tag">Trabalhista</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="imposto-seletivo-mp-congresso-novembro.html" class="post-card">
+    <div class="data">3 de novembro de 2026</div>
+    <h2>Medida Provisória do Imposto Seletivo: envio ao Congresso Nacional em <em>3 de novembro de 2026</em></h2>
+    <p>Análise do cronograma de transição do Imposto Seletivo, do fundamento normativo da Medida Provisória encaminhada ao Congresso e dos setores diretamente afetados pela nova exação.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="nfse-nacional-obrigatoria-simples-nacional.html" class="post-card">
+    <div class="data">2 de novembro de 2026</div>
+    <h2>Resolução CGSN nº 191/2026: Emissor Nacional da NFS-e torna-se obrigatório para ME e EPP do Simples Nacional a partir de 1º de novembro de 2026</h2>
+    <p>Análise do fundamento normativo, do histórico de prorrogação do prazo (de setembro para novembro) e do âmbito subjetivo da obrigatoriedade, com distinção em relação ao cronograma de destaque de CBS e IBS para 2027.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="tst-vendedora-claro-depressao-indenizacao.html" class="post-card">
+    <div class="data">30 de outubro de 2026</div>
+    <h2>TST mantém indenização de <em>R$ 80 mil</em> por depressão relacionada ao trabalho</h2>
+    <p>A 3ª Turma do TST manteve condenação fundada em laudo pericial e assédio moral comprovado, aplicando a Súmula 126. A exposição independe da suspensão das sanções da NR-1 em curso no STF.</p>
+    <span class="tag">Compliance</span><span class="tag">Empresarial</span>
+  </a>
+
+    <a href="cbs-113-iva-30-maior-mundo-impacto-juridico.html" class="post-card">
+    <div class="data">29 de outubro de 2026</div>
+    <h2>Alíquota de 11,3% da CBS: IVA brasileiro pode chegar a <em>30%</em> e gerar judicialização</h2>
+    <p>Análise da proposta aprovada pelo TCU em 28/10/2026: metodologia de cálculo, comparação internacional, impacto sobre o lucro presumido e profissões regulamentadas, e riscos de judicialização do cronograma de implementação.</p>
+    <span class="tag">Tributário</span><span class="tag">Empresarial</span>
+  </a>
+
+    <a href="tcu-aprova-aliquota-referencia-cbs-113.html" class="post-card">
+    <div class="data">28 de outubro de 2026</div>
+    <h2>TCU aprova alíquota de referência da CBS em <em>11,3%</em>, acima da estimativa até então vigente</h2>
+    <p>Em 28 de outubro de 2026, o TCU aprovou a alíquota de referência da CBS em 11,3%, acima da estimativa não oficial de 9,21% do Comitê Gestor do IBS. Análise do fundamento legal, da metodologia de cálculo e dos próximos passos no Senado.</p>
+    <span class="tag">Tributário</span><span class="tag">Empresarial</span>
+  </a>
+
+    <a href="stj-paternidade-registro-acao-propria-sucessao-empresarial.html" class="post-card">
+    <div class="data">28 de outubro de 2026</div>
+    <h2>STJ: alteração do registro de paternidade exige <em>ação judicial própria</em>, mesmo com DNA positivo</h2>
+    <p>A 4ª Turma do STJ manteve decisão que afasta a alteração do registro de paternidade por mera homologação de acordo, ainda que amparado em exame de DNA positivo. Repercussões para sucessão empresarial e governança familiar.</p>
+    <span class="tag">Jurídico</span><span class="tag">Cartório</span>
+  </a>
+
+    <a href="cbs-aliquota-tcu-senado-prazo-simples-30-outubro.html" class="post-card">
+    <div class="data">26 de outubro de 2026</div>
+    <h2>30 de outubro de 2026: coincidência entre o prazo do TCU para a <em>alíquota de referência da CBS</em> e a opção pelo regime regular no Simples Nacional</h2>
+    <p>Em 30 de outubro, vencem simultaneamente o prazo do TCU para enviar ao Senado o cálculo da alíquota de referência da CBS — com estimativas não oficiais de 27,91% de carga combinada — e o prazo de opção pelo regime regular de IBS e CBS no Simples Nacional.</p>
+    <span class="tag">Tributário</span><span class="tag">Empresarial</span>
+  </a>
+
+    <a href="lc238-2026-remissao-divida-mei-empresas.html" class="post-card">
+    <div class="data">26 de outubro de 2026</div>
+    <h2>Lei Complementar nº 238/2026: remissão de débitos do MEI e <em>novo teto de faturamento</em></h2>
+    <p>Análise da LC nº 238, de 21 de outubro de 2026: remissão de débitos federais do MEI, cronograma de vigência e repercussões para empresas que contratam prestadores de serviço optantes pelo regime.</p>
+    <span class="tag">Tributário</span><span class="tag">Empresarial</span>
+  </a>
+
+    <a href="consulta-fornecedor-ibs-cbs-simples-nacional.html" class="post-card">
+    <div class="data">23 de outubro de 2026</div>
+    <h2>Consulta pública do regime de IBS e CBS de fornecedores optantes do Simples e prazo final de <em>30 de outubro</em></h2>
+    <p>A Receita Federal disponibilizou, no Portal do Simples Nacional, consulta pelo CNPJ ao regime de IBS e CBS adotado por fornecedores optantes. Análise do prazo de opção pelo regime regular, que se encerra em 30 de outubro de 2026.</p>
+    <span class="tag">Tributário</span><span class="tag">Empresarial</span>
+  </a>
+
+    <a href="resolucao-conjunta-21-2026-open-finance.html" class="post-card">
+    <div class="data">23 de outubro de 2026</div>
+    <h2>Resolução Conjunta BCB/CMN nº 21/2026: novas regras de consentimento e governança nas parcerias do Open Finance</h2>
+    <p>Em 22 de outubro de 2026, o Banco Central e o CMN aprovaram a Resolução Conjunta nº 21, com novas exigências de consentimento específico, fiscalização de parcerias e responsabilidade de diretoria e conselho para as instituições participantes do Open Finance.</p>
+    <div style="margin-top:12px;"><span class="tag">Compliance</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="stf-tema-118-iss-pis-cofins.html" class="post-card">
+    <div class="data">22 de outubro de 2026</div>
+    <h2>Tema 118 do STF: exclusão do ISS da base de cálculo do PIS e da Cofins (RE 592.616)</h2>
+    <p>Em 21 de outubro de 2026, o STF concluiu, por 6 votos a 5, o julgamento do Tema 118, em repercussão geral. Análise do fundamento, do placar, da modulação pendente e da via de recuperação de créditos tributários.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="aneel-reforma-tributaria-tarifas-energia.html" class="post-card">
+    <div class="data">21 de outubro de 2026</div>
+    <h2>ANEEL abre consultas públicas sobre os efeitos da reforma tributária nos contratos e tarifas de energia elétrica</h2>
+    <p>Em 20 de outubro de 2026, a diretoria da ANEEL aprovou, por unanimidade, a abertura de duas consultas públicas de 10 dias sobre a retirada do PIS/Pasep e da Cofins dos contratos regulados de energia e os créditos remanescentes vinculados à Base de Remuneração Regulatória, com vigência a partir de 1º de janeiro de 2027.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="stf-itbi-holding-decisao-final.html" class="post-card">
+    <div class="data">21 de outubro de 2026</div>
+    <h2>Tema 1.348 do STF: concluído julgamento sobre imunidade de ITBI na integralização de imóveis em sociedades imobiliárias</h2>
+    <p>Em 19 de outubro de 2026, o STF concluiu, por 9 votos a 2, o julgamento do Tema 1.348 (RE 1.495.108): a imunidade de ITBI também se aplica a sociedades com atividade preponderantemente imobiliária na integralização de capital.</p>
+    <div style="margin-top:12px;"><span class="tag">Imobiliário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+    <a href="pec-ipi-imposto-seletivo-2027.html" class="post-card">
+    <div class="data">19 de outubro de 2026</div>
+    <h2>Governo estuda PEC para manutenção temporária do IPI sobre produtos sujeitos ao Imposto Seletivo</h2>
+    <p>Para cobrir o intervalo criado pelo atraso na fixação das alíquotas do Imposto Seletivo, o Ministério da Fazenda estuda o envio de Proposta de Emenda Constitucional para manter, em caráter temporário, a cobrança do IPI sobre setores específicos a partir de janeiro de 2027.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+
+    <a href="ec-141-2026-fim-escala-6x1-jornada-trabalho.html" class="post-card">
+    <div class="data">19 de outubro de 2026</div>
+    <h2>Emenda Constitucional nº 141/2026: fim da escala 6x1 e redução da jornada semanal para 40 horas</h2>
+    <p>Análise da Emenda Constitucional nº 141, de 16 de outubro de 2026: alteração do art. 7º da CF, cronograma de transição, exceções e pontos de atenção para a gestão de pessoas nas empresas.</p>
+    <div style="margin-top:12px;"><span class="tag">Empresarial</span><span class="tag">Compliance</span></div>
+  </a>
+
+
+    <a href="psa-decreto-sac-atendimento.html" class="post-card">
+    <div class="data">14 de outubro de 2026</div>
+    <h2>Decreto nº 13.135/2026: novo regime do Serviço de Atendimento ao Consumidor (SAC) entra em vigor em 2 de novembro de 2026</h2>
+    <p>Análise do Decreto nº 13.135, de 9 de outubro de 2026: abrangência subjetiva, parâmetros de tempo de espera, atendimento humano, limite de níveis de menu, cancelamento imediato e riscos de fiscalização pela Senacon.</p>
+    <div style="margin-top:12px;"><span class="tag">Compliance</span><span class="tag">Empresarial</span></div>
+  </a>
+
+
+    <a href="split-payment-extincao-viabilidade-juridica.html" class="post-card">
+    <div class="data">13 de outubro de 2026</div>
+    <h2>Proposta de extinção do Split Payment: os limites legais para alterar a sistemática da LC nº 214/2025</h2>
+    <p>Declaração de pré-candidato à Presidência sobre a extinção do split payment reabre o debate sobre os limites normativos para alteração do mecanismo, à luz da Lei Complementar nº 214/2025.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="cbs-86-porcento-notas-fiscais.html" class="post-card">
+    <div class="data">10 de outubro de 2026</div>
+    <h2>Receita Federal confirma que 86% dos documentos fiscais já destacam a CBS</h2>
+    <p>Painel de Registro de Operações de Consumo da Receita Federal aponta que 86% das notas fiscais emitidas por contribuintes obrigados já destacam corretamente a CBS. Análise da base normativa e dos riscos para o período de transição.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="imposto-seletivo-mp-atraso.html" class="post-card">
+    <div class="data">7 de outubro de 2026</div>
+    <h2>Imposto Seletivo: prazo da noventena expira sem edição da medida provisória que fixaria as alíquotas para 2027</h2>
+    <p>Em 2 de outubro de 2026, o Ministro da Fazenda confirmou que o ato normativo permanece em negociação no Poder Executivo, sem data certa. Análise dos fundamentos normativos, dos riscos ao cronograma de vigência e do impacto orçamentário estimado em R$ 3,82 bilhões.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="tst-professor-cancer-demissao-discriminatoria.html" class="post-card">
+    <div class="data">7 de outubro de 2026</div>
+    <h2>TST reconhece dispensa discriminatória de empregado em tratamento de câncer e determina reintegração com indenização de R$ 20.000,00</h2>
+    <p>Em decisão divulgada em 5 de outubro de 2026, a 2ª Turma do TST reformou acórdãos que negavam reintegração a professor universitário dispensado durante tratamento de linfoma não-Hodgkin. Análise dos fundamentos da Súmula 443 do TST e das implicações para a gestão de pessoas.</p>
+    <div style="margin-top:12px;"><span class="tag">Compliance</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="nf-e-adiamento-notas-tecnicas-outubro.html" class="post-card">
+    <div class="data">6 de outubro de 2026</div>
+    <h2>ENCAT adia cronograma das Notas Técnicas 2025.002, 2026.007 e 2026.008 da NF-e: homologação em 26 de outubro e produção em 16 de novembro de 2026</h2>
+    <p>Comunicado da Coordenação Técnica do ENCAT, de 5 de outubro de 2026, revisa o cronograma de implantação de três Notas Técnicas da NF-e vinculadas ao IBS e à CBS. Análise do conteúdo normativo, do cronograma revisado e dos impactos para empresas emissoras.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="nt-2026-004-cte-contingencia-offline.html" class="post-card">
+    <div class="data">5 de outubro de 2026</div>
+    <h2>Ato Técnico Conjunto RFB/Sufis/CGIBS/DE nº 8/2026: Nota Técnica 2026.004 institui valor líquido e contingência offline no CT-e e em mais cinco documentos fiscais eletrônicos</h2>
+    <p>Em 29 de setembro de 2026, o Ato Técnico Conjunto RFB/Sufis/CGIBS/DE nº 8/2026 aprovou a Nota Técnica 2026.004, alterando CT-e, NFCom, BP-e, NF3e, NFAg e NFGás. Análise do cronograma de vigência e dos impactos para transportadoras e demais emissores.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="psa-plano-saude-falso-coletivo.html" class="post-card">
+    <div class="data">5 de outubro de 2026</div>
+    <h2>Processo nº 0878251-45.2025.8.15.2001: TJ/PB reconhece "falso coletivo" em plano de saúde empresarial e determina aplicação dos índices ANS de reajuste individual</h2>
+    <p>Em decisão de 3 de outubro de 2026, a 2ª Turma Recursal Permanente de João Pessoa reconheceu "falso coletivo" em plano com apenas três beneficiários do mesmo núcleo familiar. Análise dos critérios de caracterização e das implicações contratuais.</p>
+    <div style="margin-top:12px;"><span class="tag">Compliance</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="split-payment-fase-testes-outubro.html" class="post-card">
+    <div class="data">4 de outubro de 2026</div>
+    <h2>Plataforma Pública do Split Payment: Receita Federal comunica início da fase de testes de integração com PSPs em 15 de outubro de 2026</h2>
+    <p>Comunicado da Receita Federal de 30 de setembro de 2026 formaliza, com base no Ato Técnico Conjunto RFB/CGIBS nº 4/2026, o cronograma de testes de integração entre PSPs e a Plataforma Pública do Split Payment. Análise do cronograma e dos impactos contratuais.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="ibs-cbs-nfse-nfcom-outubro.html" class="post-card">
+    <div class="data">1º de outubro de 2026</div>
+    <h2>Ato Conjunto RFB/CGIBS nº 4/2026: obrigatoriedade do destaque de IBS e CBS em NFS-e e NFCom a partir de 1º de outubro de 2026</h2>
+    <p>Em 1º de outubro de 2026, entra em vigor a obrigatoriedade de destaque dos campos de IBS e CBS na NFS-e, na NFCom, na DIR e em eventos da DeRE. Análise do cronograma, das exceções setoriais e da natureza da obrigação acessória em 2026.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="resolucao-cgsn-194-prorrogacao-simples-nacional.html" class="post-card">
+    <div class="data">30 de setembro de 2026</div>
+    <h2>Resolução CGSN nº 194/2026: prorrogação do prazo de opção pelo Simples Nacional para 2027</h2>
+    <p>O Comitê Gestor do Simples Nacional prorrogou, de 30 de setembro para 15 de outubro de 2026, o prazo de opção pelo Simples Nacional para 2027. Análise do fundamento normativo, dos prazos vigentes e do que permanece inalterado.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="liminar-exclusao-ibs-cbs-base-icms.html" class="post-card">
+    <div class="data">28 de setembro de 2026</div>
+    <h2>MS nº 1138866-98.2026.8.26.0053: liminar exclui IBS e CBS da base de cálculo do ICMS</h2>
+    <p>Em decisão de 9 de setembro de 2026, a 16ª Vara da Fazenda Pública de São Paulo concedeu liminar reconhecendo a ausência de autorização legal para a inclusão do IBS e da CBS na base de cálculo do ICMS. Análise dos fundamentos, do alcance do precedente e das implicações para o contencioso tributário da Reforma.</div>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="stj-dissolucao-sociedade-apuracao-haveres.html" class="post-card">
+    <div class="data">28 de setembro de 2026</div>
+    <h2>REsp 2.180.645: STJ anula acórdãos do TJ/SP por ausência de fundamentação em dissolução parcial de sociedade</h2>
+    <p>Em decisão noticiada em 26 de setembro de 2026, a Terceira Turma do STJ anulou acórdãos do TJ/SP em ação de dissolução parcial de sociedade de fato e apuração de haveres, por violação ao art. 489, §1º, do CPC. Análise do caso e recomendações.</p>
+    <div style="margin-top:12px;"><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="duimp-ibs-cbs-importacao.html" class="post-card">
+    <div class="data">27 de setembro de 2026</div>
+    <h2>Comunicados Siscomex Importação nº 089/2026 e nº 100/2026: alterações na DUIMP para a Reforma Tributária do Consumo</h2>
+    <p>Em 27 de setembro de 2026, entraram em produção no Portal Único Siscomex as alterações na Declaração Única de Importação vinculadas ao IBS e à CBS. Análise do fundamento normativo e dos impactos operacionais para empresas importadoras.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="split-payment-manual-tecnico-completo.html" class="post-card">
+    <div class="data">25 de setembro de 2026</div>
+    <h2>Ato Técnico Conjunto RFB/CGIBS nº 5/2026: Receita Federal e CGIBS aprovam documentação técnica integral da Plataforma Pública do Split Payment</h2>
+    <p>Em 23 de setembro de 2026, o Ato Técnico Conjunto RFB/CGIBS nº 5/2026 consolidou os seis manuais técnicos da Plataforma Pública do Split Payment (CBS e IBS). Análise do conteúdo normativo, do âmbito subjetivo e dos impactos contratuais para as empresas.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="nr1-riscos-psicossociais-prorrogacao-90-dias.html" class="post-card">
+    <div class="data">25 de setembro de 2026</div>
+    <h2>ADPF 1.316: STF prorroga por 90 dias a suspensão de sanções da NR-1 sobre riscos psicossociais</h2>
+    <p>Em 25 de setembro de 2026, o ministro André Mendonça prorrogou por mais 90 dias, a partir de 23 de setembro, a suspensão da eficácia sancionatória de quatro itens da NR-1. Análise dos fundamentos e das obrigações que permanecem exigíveis.</p>
+    <div style="margin-top:12px;"><span class="tag">Compliance</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="conformidade-ibs-cbs-levantamento-qive.html" class="post-card">
+    <div class="data">24 de setembro de 2026</div>
+    <h2>Levantamento aponta que 40,71% das empresas do regime regular seguem sem conformidade plena a IBS e CBS</h2>
+    <p>Estudo da plataforma Qive, divulgado em 23 de setembro de 2026, analisou 226 milhões de documentos fiscais eletrônicos e identificou disparidade setorial e risco de ruptura de crédito tributário na cadeia de fornecimento, especialmente com fornecedores do Simples Nacional e MEI.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="forca-tarefa-reforma-tributaria-tira-duvidas.html" class="post-card">
+    <div class="data">23 de setembro de 2026</div>
+    <h2>Força-tarefa institui portal único de orientação sobre a Reforma Tributária do Consumo</h2>
+    <p>Em 18 de setembro de 2026, Receita Federal, CFC, Sebrae e Fenacon formalizaram força-tarefa conjunta e o Programa da Reforma Tributária do Consumo, portal com calculadora, simulador de DARF da CBS e chat de atendimento. Análise do alcance e dos limites da iniciativa para fins de conformidade.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="sucessao-empresarial-fraudulenta-tjsp.html" class="post-card">
+    <div class="data">18 de setembro de 2026</div>
+    <h2>Sucessão empresarial fraudulenta: TJ-SP mantém redirecionamento de execução com base em confusão patrimonial</h2>
+    <p>Em 18 de setembro de 2026, a 28ª Câmara de Direito Privado do TJ-SP confirmou a inclusão de empresa sucessora em execução, com base em indícios de continuidade operacional, identidade do objeto social e gestão familiar comum. Análise do processo 2017795-77.2026.8.26.0000.</p>
+    <div style="margin-top:12px;"><span class="tag">Empresarial</span><span class="tag">Compliance</span></div>
+  </a>
+
+  <a href="cooperativas-ibs-cbs-regime-especifico.html" class="post-card">
+    <div class="data">21 de setembro de 2026</div>
+    <h2>Regime Específico do IBS e da CBS para Sociedades Cooperativas: Orientação Conjunta RFB/CGIBS fixa prazo de opção até 31 de outubro de 2026</h2>
+    <p>Orientação Conjunta de 18 de setembro de 2026 disciplina a opção pelo regime do art. 271 da LC nº 214/2025, que reduz a zero as alíquotas de IBS e CBS em operações das cooperativas. Prazo de opção até 31 de outubro, com efeitos a partir de 1º de janeiro de 2027.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="assedio-eleitoral-empresas-2026.html" class="post-card">
+    <div class="data">21 de setembro de 2026</div>
+    <h2>Assédio eleitoral nas relações de trabalho: levantamento do TST/CSJT aponta envolvimento institucional em 91,9% dos casos</h2>
+    <p>Levantamento divulgado em 15 de setembro de 2026 identificou 738 ações sobre assédio eleitoral na Justiça do Trabalho. A Resolução CSJT nº 452/2026 institui dever de comunicação ex officio ao Ministério Público, e a Resolução TSE nº 23.755/2026 amplia a responsabilização das empresas.</p>
+    <div style="margin-top:12px;"><span class="tag">Compliance</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="calculadora-cbs-ibs-simples-nacional.html" class="post-card">
+    <div class="data">18 de setembro de 2026</div>
+    <h2>Calculadora de Tributos sobre o Consumo: Receita Federal lança simulador oficial a 12 dias do prazo de opção do Simples Nacional para 2027</h2>
+    <p>Em 18 de setembro de 2026, a Receita Federal disponibilizou ferramenta oficial de simulação de CBS e IBS, e o secretário Robinson Barreirinhas confirmou a possibilidade de revisão da opção do Simples Nacional em caso de definição tardia da alíquota pelo Senado.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="stj-suspende-processos-aluguel-temporada-condominio.html" class="post-card">
+    <div class="data">18 de setembro de 2026</div>
+    <h2>Tema 1.443 do STJ: suspensão nacional dos processos sobre locação de curta temporada em condomínios residenciais</h2>
+    <p>Em 17 de setembro de 2026, o STJ divulgou a suspensão nacional de todos os processos que discutem se a cláusula de destinação residencial da convenção condominial basta para vedar a locação por temporada via plataformas digitais. Análise do Tema 1.443.</p>
+    <div style="margin-top:12px;"><span class="tag">Imobiliário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="split-payment-cronograma-2027-2028.html" class="post-card">
+    <div class="data">17 de setembro de 2026</div>
+    <h2>Split Payment: Receita Federal confirma fase opcional B2B em 2027 e adia obrigatoriedade geral para 2028</h2>
+    <p>Declarações da Receita Federal entre 30 de agosto e 16 de setembro de 2026 detalham o cronograma faseado do split payment previsto pelo Decreto nº 12.955/2026: fase opcional restrita a operações B2B em 2027 e obrigatoriedade geral apenas em 2028.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="stf-itbi-imunidade-holding-imobiliaria.html" class="post-card">
+    <div class="data">16 de setembro de 2026</div>
+    <h2>Tema 1.348 do STF: julgamento sobre imunidade de ITBI na integralização de imóveis é suspenso</h2>
+    <p>Em sessão de 2 de setembro de 2026, o STF ouviu as sustentações orais das partes no RE 1.495.108 e suspendeu novamente o julgamento sobre imunidade de ITBI na integralização de imóveis ao capital de sociedades imobiliárias, sem data para retomada.</p>
+    <div style="margin-top:12px;"><span class="tag">Imobiliário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="cbs-aliquota-referencia-tcu.html" class="post-card">
+    <div class="data">15 de setembro de 2026</div>
+    <h2>Rito de fixação da alíquota de referência da CBS: modelo de cálculo enviado ao TCU sem estimativa numérica</h2>
+    <p>Em 14 de setembro de 2026, a Receita Federal encaminhou ao TCU o modelo de cálculo da alíquota de referência da CBS. Análise do rito procedimental e do cronograma legal até dezembro de 2026.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="lc236-teto-multas-tributarias.html" class="post-card">
+    <div class="data">7 de setembro de 2026</div>
+    <h2>Lei Complementar 236/2026: teto de multas tributárias e novo marco do contencioso administrativo fiscal</h2>
+    <p>Sancionada em 4 de setembro de 2026, a LC 236 altera o CTN e institui teto de 75%, 100% ou 150% para multas tributárias, além de novo processo administrativo fiscal nacional e mediação/arbitragem tributária.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="stj-honorarios-recuperacao-judicial-tema-1250.html" class="post-card">
+    <div class="data">7 de setembro de 2026</div>
+    <h2>Tema 1250 do STJ: critérios para honorários sucumbenciais na impugnação ao crédito em recuperação judicial e falência</h2>
+    <p>Análise do julgamento do Tema 1250 dos recursos repetitivos: a 2ª Seção do STJ fixou, em 3 de setembro de 2026, os critérios de cabimento e de base de cálculo dos honorários advocatícios no incidente de impugnação ao crédito.</p>
+    <div style="margin-top:12px;"><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="nr1-riscos-psicossociais-prazo-setembro.html" class="post-card">
+    <div class="data">2 de setembro de 2026</div>
+    <h2>ADPF 1.316: fim do prazo de suspensão das penalidades da NR-1 sobre riscos psicossociais em 23 de setembro de 2026</h2>
+    <p>Análise da ADPF 1.316: o STF suspendeu por 90 dias, a partir de 25 de junho de 2026, as penalidades da NR-1 relativas a riscos psicossociais. O prazo se encerra por volta de 23 de setembro de 2026.</p>
+    <div style="margin-top:12px;"><span class="tag">Compliance</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="ato-conjunto-rfb-cgibs-2-2026.html" class="post-card">
+    <div class="data">27 de agosto de 2026</div>
+    <h2>Ato Conjunto RFB/Sufis/CGIBS/DE nº 2/2026: atualização dos leiautes técnicos de NF-e, NFC-e e BP-e</h2>
+    <p>Análise do Ato Conjunto RFB/Sufis/CGIBS/Diretoria Executiva nº 2/2026, que atualiza os leiautes técnicos de NF-e, NFC-e, BP-e e documentos fiscais setoriais vinculados ao IBS e à CBS.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="split-payment-simples-2027.html" class="post-card">
+    <div class="data">27 de agosto de 2026</div>
+    <h2>Split Payment e Simples Nacional: exclusão do regime tradicional e o prazo decisório de setembro de 2026</h2>
+    <p>Análise da Resolução CGSN nº 190/2026: fundamentos jurídicos da não incidência do split payment sobre o Simples Nacional tradicional em 2027, o regime híbrido e o prazo irrevogável de opção entre 1º e 30 de setembro de 2026.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="cadastro-imobiliario-brasileiro.html" class="post-card">
+    <div class="data">21 de agosto de 2026</div>
+    <h2>Cadastro Imobiliário Brasileiro: o "CPF dos imóveis" — PSA Advocacia Empresarial</h2>
+    <p>O CIB vai unificar dados de todos os imóveis do país. Entenda o que é, como funciona e o impacto na fiscalização de aluguéis e transações imobiliárias.</p>
+    <div style="margin-top:12px;"><span class="tag">Imobiliário</span></div>
+  </a>
+
+  <a href="compliance-pme.html" class="post-card">
+    <div class="data">21 de agosto de 2026</div>
+    <h2>Compliance não é mais coisa só de empresa grande — PSA Advocacia Empresarial</h2>
+    <p>Compliance deixou de ser exclusividade de grandes corporações. Entenda por que pequenas e médias empresas também precisam de um programa mínimo de integridade.</p>
+    <div style="margin-top:12px;"><span class="tag">Compliance</span></div>
+  </a>
+
+  <a href="due-diligence-terceiros.html" class="post-card">
+    <div class="data">21 de agosto de 2026</div>
+    <h2>Due diligence de terceiros: por que virou prioridade em 2026 — PSA Advocacia Empresarial</h2>
+    <p>Due diligence de terceiros deixou de ser checklist burocrático e passou a ser instrumento central de governança. Entenda o novo cenário de risco.</p>
+    <div style="margin-top:12px;"><span class="tag">Compliance</span></div>
+  </a>
+
+  <a href="e-notariado-atos-digitais.html" class="post-card">
+    <div class="data">21 de agosto de 2026</div>
+    <h2>e-Notariado: atos notariais 100% digitais já são realidade — PSA Advocacia Empresarial</h2>
+    <p>A plataforma e-Notariado já responde por quase metade dos atos praticados nos cartórios brasileiros. Entenda como funciona e o que já pode ser feito digitalmente.</p>
+    <div style="margin-top:12px;"><span class="tag">Cartório</span></div>
+  </a>
+
+  <a href="ibs-cbs-explicado-empresarios.html" class="post-card">
+    <div class="data">21 de agosto de 2026</div>
+    <h2>CBS e IBS explicados para quem empreende — PSA Advocacia Empresarial</h2>
+    <p>Entenda de forma simples como funcionam os dois novos tributos que substituem PIS, Cofins, ICMS e ISS, e o que muda na prática para sua empresa.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span></div>
+  </a>
+
+  <a href="lei-inquilinato-2026.html" class="post-card">
+    <div class="data">21 de agosto de 2026</div>
+    <h2>Nova Lei do Inquilinato 2026: o que mudou para quem aluga e quem loca — PSA Advocacia Empresarial</h2>
+    <p>Contrato escrito obrigatório, fim da garantia dupla e novas regras tributárias. Entenda as mudanças na Lei do Inquilinato que já valem em 2026.</p>
+    <div style="margin-top:12px;"><span class="tag">Imobiliário</span></div>
+  </a>
+
+  <a href="panorama-tributario-17-a-21-agosto.html" class="post-card">
+    <div class="data">21 de agosto de 2026</div>
+    <h2>Panorama Tributário Semanal: STF, Receita Federal e Reforma Tributária (17 a 21 de agosto de 2026)</h2>
+    <p>Análise das principais decisões e atos normativos tributários da semana: vedação de progressividade de IPTU por metragem, editais de transação tributária, adiamento do cronograma de IBS/CBS e pauta do STF sobre o voto de qualidade do Carf.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span></div>
+  </a>
+
+  <a href="psa-giro-tributario-agosto.html" class="post-card">
+    <div class="data">21 de agosto de 2026</div>
+    <h2>Panorama Tributário Semanal: STF, Receita Federal e Reforma Tributária (17 a 21 de agosto de 2026)</h2>
+    <p>Análise das principais decisões e atos normativos tributários da semana: vedação de progressividade de IPTU por metragem, editais de transação tributária, adiamento do cronograma de IBS/CBS e pauta do STF sobre o voto de qualidade do Carf.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span></div>
+  </a>
+
+  <a href="provimento-213-cnj-cartorios.html" class="post-card">
+    <div class="data">21 de agosto de 2026</div>
+    <h2>Provimento 213/2026: nova exigência de segurança para cartórios — PSA Advocacia Empresarial</h2>
+    <p>O CNJ ampliou exigências de tecnologia, segurança da informação e continuidade operacional para mais de 12 mil serventias extrajudiciais. Entenda o que muda.</p>
+    <div style="margin-top:12px;"><span class="tag">Cartório</span></div>
+  </a>
+
+  <a href="reforma-codigo-civil-empresa.html" class="post-card">
+    <div class="data">21 de agosto de 2026</div>
+    <h2>Reforma do Código Civil: o que muda no Direito de Empresa — PSA Advocacia Empresarial</h2>
+    <p>A reforma do Livro da Empresa consolida entendimentos já sedimentados na jurisprudência e cria princípios próprios do Direito Empresarial. Entenda os principais pontos.</p>
+    <div style="margin-top:12px;"><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="tendencias-juridico-corporativo-2026.html" class="post-card">
+    <div class="data">21 de agosto de 2026</div>
+    <h2>7 tendências para o jurídico corporativo em 2026 — PSA Advocacia Empresarial</h2>
+    <p>Departamentos jurídicos corporativos ingressam em 2026 num cenário de transformação profunda. Conheça as principais tendências que vão moldar a função jurídica nas empresas.</p>
+    <div style="margin-top:12px;"><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="reforma-tributaria-revisao-contratual.html" class="post-card">
+    <div class="data">10 de agosto de 2026</div>
+    <h2>Reforma Tributária e o dever de revisão contratual: o que as empresas precisam avaliar</h2>
+    <p>A implementação do IBS e da CBS impõe às empresas a revisão de cláusulas contratuais de repasse tributário, reajuste e recebíveis. Análise técnica dos pontos de atenção e recomendações práticas para o período de transição.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="carf-voto-qualidade-stf.html" class="post-card">
+    <div class="data">3 de agosto de 2026</div>
+    <h2>STF e o fim do voto de qualidade no CARF</h2>
+    <p>Análise do julgamento das ADIs 6399, 6415 e 6403, com placar parcial de 5 a 1 contra a Fazenda Nacional, e seus efeitos sobre o contencioso administrativo tributário.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="ibs-cbs-nota-fiscal-agosto.html" class="post-card">
+    <div class="data">15 de julho de 2026</div>
+    <h2>Rejeição automática de documentos fiscais a partir de 3 de agosto de 2026</h2>
+    <p>Análise dos fundamentos normativos e riscos operacionais da obrigatoriedade dos campos de IBS e CBS em documentos fiscais eletrônicos, com efeitos a partir de 3 de agosto de 2026.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="lucro-presumido-lc224.html" class="post-card">
+    <div class="data">15 de julho de 2026</div>
+    <h2>A majoração de 10% do lucro presumido: fundamentos para afastar a cobrança</h2>
+    <p>Análise técnica dos fundamentos jurídicos para contestar a majoração de 10% na base de cálculo do IRPJ e CSLL imposta pela LC nº 224/2025.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="split-payment.html" class="post-card">
+    <div class="data">14 de julho de 2026</div>
+    <h2>Split Payment: obrigações e riscos jurídicos na nova arrecadação</h2>
+    <p>Análise da documentação técnica do Split Payment (Ato Conjunto RFB/CGIBS nº 2/2026): obrigações acessórias, cessão de recebíveis e cronograma de implementação.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span><span class="tag">Empresarial</span></div>
+  </a>
+
+  <a href="reforma-tributaria-cronograma-empresas.html" class="post-card">
+    <div class="data">21 de agosto de 2026</div>
+    <h2>Reforma tributária: cronograma completo para as empresas se prepararem — PSA Advocacia Empresarial</h2>
+    <p>A reforma tributária já começou a valer em 2026. Veja o cronograma completo de transição do IBS e CBS e o que sua empresa precisa fazer em cada fase.</p>
+    <div style="margin-top:12px;"><span class="tag">Tributário</span></div>
+  </a>
+
+  <div class="inline-signup" style="margin:44px 0 10px; padding:28px 24px; background:linear-gradient(135deg, rgba(172,142,83,0.08), rgba(172,142,83,0.02)); border:1px solid rgba(172,142,83,0.3); border-radius:14px;">
+      <h3 style="font-family:'Playfair Display',serif; font-size:21px; color:var(--ink); margin-bottom:8px;">Quer receber isso direto no seu e-mail?</h3>
+      <p style="font-family:'Inter',sans-serif; font-size:13.5px; color:var(--text); margin-bottom:16px;">Conteúdo jurídico e de gestão, direto no seu e-mail, sempre que publicarmos algo novo.</p>
+      <form method="POST" action="https://730b9dd4.sibforms.com/serve/MUIFALEIUDBQeWWEqViULl8_XwoAy3JM2bQEsNWvcHLhZT_qEr-89L85E6JUSzabp8ShJU8eMkRYGzD2R_9N8t1XSh9_5aMZBYN21ULLzq2pVNafeSyt3EpOU3BjRwU5ydiCxU__tKyv29bGrhGmqlr3yZowUw2R9yR196PnZrbHOh8F0xzMMUXCLBkjdWGlPgtlZaFCgBPotND46A==" style="display:flex; flex-direction:column; gap:10px;">
+        <input type="text" name="NOME" placeholder="Seu nome" required style="width:100%; padding:12px 14px; border-radius:8px; border:1px solid var(--border); background:#FFFFFF; color:var(--ink); font-family:'Inter',sans-serif; font-size:14px; outline:none;">
+        <input type="text" name="EMAIL" placeholder="seu@email.com" required style="width:100%; padding:12px 14px; border-radius:8px; border:1px solid var(--border); background:#FFFFFF; color:var(--ink); font-family:'Inter',sans-serif; font-size:14px; outline:none;">
+        <button type="submit" style="padding:13px; border:none; border-radius:8px; background:var(--gold-dark); color:#FFFFFF; font-family:'Inter',sans-serif; font-weight:700; font-size:13.5px; letter-spacing:0.03em; text-transform:uppercase; cursor:pointer;">Quero receber</button>
+      </form>
+      <div style="font-family:'Inter',sans-serif; font-size:10.5px; color:var(--muted); margin-top:10px;">Sem spam. Você pode cancelar a inscrição quando quiser.</div>
+    </div>
+
+</main>
+<footer class="site">
+  © PSA Advocacia Empresarial
+  <div class="contact-row">
+    <a href="https://instagram.com/psaadvocaciaempresarial" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg> @psaadvocaciaempresarial</a>
+    <a href="https://wa.me/5521983884842" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.36 5.07L2 22l5.07-1.33A9.94 9.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.818a9.77 9.77 0 0 1-4.98-1.363l-.357-.213-4.583 1.114 1.128-4.464-.234-.367A9.78 9.78 0 0 1 5.182 15c0-5.964 4.854-10.818 10.819-10.818S26.818 9.036 26.818 15 21.965 24.818 16.001 24.818zm5.605-8.14c-.307-.154-1.816-.897-2.098-.999-.281-.103-.486-.154-.69.153-.205.308-.792.999-.97 1.204-.179.205-.358.23-.665.077-.307-.154-1.297-.478-2.47-1.523-.913-.814-1.53-1.82-1.708-2.128-.179-.307-.019-.473.135-.626.138-.138.307-.358.46-.537.154-.18.205-.307.307-.512.103-.205.051-.384-.026-.537-.077-.154-.69-1.663-.945-2.278-.249-.598-.502-.517-.69-.527l-.588-.01c-.205 0-.537.077-.818.384s-1.075 1.05-1.075 2.56 1.1 2.97 1.253 3.175c.154.205 2.166 3.307 5.248 4.637.733.316 1.305.505 1.751.646.735.234 1.404.201 1.933.122.59-.088 1.816-.742 2.072-1.459.256-.716.256-1.331.179-1.459-.077-.128-.282-.205-.589-.358z" fill="currentColor"/></svg> (21) 98388-4842</a>
+    <a href="mailto:psa@psalaw.adv.br"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 6l8.5 7 8.5-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg> psa@psalaw.adv.br</a>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5521983884842" target="_blank" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" fill="white" xmlns="http://www.w3.org/2000/svg">
+    <path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.386.7 4.61 1.912 6.482L4 29l7.72-1.877A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.818a9.77 9.77 0 0 1-4.98-1.363l-.357-.213-4.583 1.114 1.128-4.464-.234-.367A9.78 9.78 0 0 1 5.182 15c0-5.964 4.854-10.818 10.819-10.818S26.818 9.036 26.818 15 21.965 24.818 16.001 24.818zm5.605-8.14c-.307-.154-1.816-.897-2.098-.999-.281-.103-.486-.154-.69.153-.205.308-.792.999-.97 1.204-.179.205-.358.23-.665.077-.307-.154-1.297-.478-2.47-1.523-.913-.814-1.53-1.82-1.708-2.128-.179-.307-.019-.473.135-.626.138-.138.307-.358.46-.537.154-.18.205-.307.307-.512.103-.205.051-.384-.026-.537-.077-.154-.69-1.663-.945-2.278-.249-.598-.502-.517-.69-.527l-.588-.01c-.205 0-.537.077-.818.384s-1.075 1.05-1.075 2.56 1.1 2.97 1.253 3.175c.154.205 2.166 3.307 5.248 4.637.733.316 1.305.505 1.751.646.735.234 1.404.201 1.933.122.59-.088 1.816-.742 2.072-1.459.256-.716.256-1.331.179-1.459-.077-.128-.282-.205-.589-.358z"/>
+  </svg>
+</a>
+
+</body>
+</html>
